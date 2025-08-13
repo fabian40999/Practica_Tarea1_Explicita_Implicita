@@ -1,0 +1,44 @@
+//Tipos de variables en las explicitas no se puede repetir
+ 
+// Variables Explicitas
+var edad_1 : Int = 50
+var name_1 : String = "Walter White"
+var random_1 : Double = 36.1666
+var random_2 : Float = -1.45
+var random_3 : Bool = false
+ 
+// Variables Implicita
+var dato_1 = 70    //Int
+var dato_2 = "Patroclo" // String
+var dato_3 = 60.5666 // Double
+var dato_4 = -2.90233 // Float
+var dato_5 = true
+ 
+ 
+// Constantes Explicitas
+let const_1 : Int = 500
+let const_2 : String = "Juan"
+let const_3 : Double = 10.756
+let const_4 : Float = -21.11
+let const_5 : Bool = true
+ 
+// Constantes Implicita
+let datoDato_1 = 1000    //Int
+let datoDato_2 = "Wilson" // String
+let datoDato_3 = 458.222 // Double
+let datoDato_4 = -43.20833 // Float
+let datoDato_5 = true
+
+
+print ("El tipo de dato_1 es \(type(of:dato_1))")
+print ("El tipo de dato_2 es \(type(of:dato_2))")
+print ("El tipo de dato_3 es \(type(of:dato_3))")
+print ("El tipo de dato_4 es \(type(of:dato_4))")
+print ("El tipo de dato_5 es \(type(of:dato_5))")
+
+
+print ("El tipo de datoDato_1 es \(type(of:datoDato_1))")
+print ("El tipo de datoDato_2 es \(type(of:datoDato_2))")
+print ("El tipo de datoDato_3 es \(type(of:datoDato_3))")
+print ("El tipo de datoDato_4 es \(type(of:datoDato_4))")
+print ("El tipo de datoDato_5 es \(type(of:datoDato_5))")
